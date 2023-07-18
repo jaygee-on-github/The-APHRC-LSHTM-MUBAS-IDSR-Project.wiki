@@ -21,4 +21,4 @@ Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-1
 
 In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy.
 
-#Implementation
+# Implementation
