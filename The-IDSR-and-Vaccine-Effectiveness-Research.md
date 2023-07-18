@@ -45,7 +45,7 @@ With vaccine doses reported, using the IDSR and COVAX, INSPIRE created a synthet
 During the ETL each row in the source data was used to create a CDM DRUG_EXPOSURE record. Just like with the other tables in the OMOP CDM, a [domain]_concept_id needs to be provided. With a DRUG_EXPOSURE, this would be a drug_concept_id. It comes from one of the standard vocabularies hosted and managed by [ATHENA](https://labs.icahn.mssm.edu/msdw/wp-content/uploads/sites/350/2022/11/OMOP-Vocabulary-Tables-Overview_lowres_2022-11-02.pdf). Here the drug_concept_id identifies the specific COVID-19 vaccine a person received. 
 
 ## DRUG_ERA
-In our vaccine effectiveness study we don't construct fully vaccinated, partially vaccinated and unvaccinated cohorts from the DRUG_EXPOSURE table. Instead in each OMOP CDM there are derived tables. One derived table is DRUG_ERA. It creates a record for each drug a person takes based on the drug_concept_id in the DRUG_EXPOSURE table:
+In our vaccine effectiveness study we don't construct fully vaccinated, partially vaccinated and unvaccinated cohorts from the DRUG_EXPOSURE table. Instead in each OMOP CDM there are derived tables. One derived table is DRUG_ERA. It hosts a record for each drug a person takes based on the drug_concept_id in the DRUG_EXPOSURE table:
 
 <img width="782" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/51878e33-c5d6-490b-8b59-a7892dfbb901">
 
