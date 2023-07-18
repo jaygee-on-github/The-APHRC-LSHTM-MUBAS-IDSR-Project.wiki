@@ -34,3 +34,21 @@ The way INSPIRE approaches study conduct is first to specify and test a study de
 In this vaccine effectiveness research we first generate a source synthetic dataset based on the IDSR immediate case-based reporting form AND a COVAX Facility Interim Distribution Forecast. Next we ETL this synthetic dataset into an OMOP CDM instance. Then, we conduct an OHDSI population effect estimation study using its cohort method design. It is an emulated clinical trial.
 
 ## Mapping the source data into the OMOP CDM
+The CDM is composed of "clinical domains". Each domain hosts a type of occurrence -- e.g. CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, MEASUREMENT, OBSERVATION and so forth. The CDM also includes a VISIT_OCCURRENCE. This occurrence serves as an umbrella for all the other occurrences in the course of a single visit. In OMOP there may be a succession of visits each of which is associated with a set of conditions, procedures, drugs, tests and so forth. In the context of the IDSR, we might open successively several cases on the same person. Each of those cases is represented as a VISIT_OCCURRENCE.
+
+In the synthetic OMOP CDM instance, INSPIRE only created one case (VISIT_OCCURRENCE) per person.
+
+With vaccine doses reported, using the IDSR and COVAX, INSPIRE created a synthetic source table that looked like this:
+
+<img width="515" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/a24c19e8-9cf7-4160-81cf-fc4d52ff23f4">
+
+During the ETL each row in the source data was used to create a CDM DRUG_EXPOSURE record. Just like with the other tables in the OMOP CDM, a [domain]_concept_id needs to be provided. With a DRUG_EXPOSURE, this would be a drug_concept_id. It comes from one of the standard vocabularies hosted and managed by [ATHENA](https://labs.icahn.mssm.edu/msdw/wp-content/uploads/sites/350/2022/11/OMOP-Vocabulary-Tables-Overview_lowres_2022-11-02.pdf). Here the drug_concept_id identifies the specific COVID-19 vaccine a person received. 
+
+In our vaccine effectiveness study we don't construct fully vaccinated, partially vaccinated and unvaccinated cohorts from the DRUG_EXPOSURE table. Instead in each OMOP CDM there are derived tables. One derived table is DRUG_ERA. It creates a record for each drug a person takes based on the drug_concept_id in the DRUG_EXPOSURE table:
+
+<img width="782" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/51878e33-c5d6-490b-8b59-a7892dfbb901">
+
+Mostly it is this table that we go to in order to construct the fully vaccinated, partially vaccinated and unvaccinated cohorts we will use as "treatments" in our emulated clinical trial.
+
+
+
