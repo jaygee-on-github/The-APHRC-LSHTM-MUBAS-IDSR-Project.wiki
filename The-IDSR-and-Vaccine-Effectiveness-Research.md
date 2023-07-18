@@ -23,11 +23,11 @@ Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-1
 In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy.
 
 # Implementation
-INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. OMOP wrangles source data int a standard format and the ATLAS data analysis workbench runs on top of OMOP. In this context INSPIRE is leveraging a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
+INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. OMOP wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. In this context INSPIRE is leveraging a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
 Here the so-called target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
 
-The outcome cohort are folks who measure COVID-19 in either saliva or blood after the “treatment”.
+The outcome cohort are folks who measure/test positive for COVID-19 in either saliva or blood after the “treatment”.
 
 The way INSPIRE approaches study conduct is first to specify and test a study design using synthetic data. Next, working with our partners in the network study, we adjust the initial design so it will work with real data.
 
