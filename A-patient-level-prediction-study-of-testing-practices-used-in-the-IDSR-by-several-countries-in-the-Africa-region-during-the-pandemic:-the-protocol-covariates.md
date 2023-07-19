@@ -52,6 +52,8 @@ As it turns out, the IDSR framework was employed in two situations -- the commun
 
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
 
+## More on Target and Outcome Cohorts
+
 ## Candidate covariates / predictors
 
 
