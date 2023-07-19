@@ -49,6 +49,8 @@ In our vaccine effectiveness study we don't construct fully vaccinated, partiall
 
 <img width="782" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/51878e33-c5d6-490b-8b59-a7892dfbb901">
 
+_From [OMOP CDM 5.4 Standardized Elements](https://ohdsi.github.io/CommonDataModel/cdm54.html#Standardized_Derived_Elements)_
+
 Mostly it is this table that we go to in order to construct the fully vaccinated, partially vaccinated and unvaccinated cohorts we will use as "treatments" in our emulated clinical trial.
 
 
