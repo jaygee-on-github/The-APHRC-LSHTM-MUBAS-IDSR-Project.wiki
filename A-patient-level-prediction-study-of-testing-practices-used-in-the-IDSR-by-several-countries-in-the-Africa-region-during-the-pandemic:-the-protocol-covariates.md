@@ -1,4 +1,5 @@
 # Background
+## A three tiered classification system that turns on specimen collection and lab results
 In the IDSR a three tiered classification system is used -- suspected, probable, confirmed:
 * **Suspected case:** indicative clinical picture, that is, patient will have fewer or atypical clinical features without being a confirmed or a probable case.
 * **Probable case:** clear clinical picture (meets the clinical case definition) that is, patient will have typical clinical features of the illness or is linked epidemiologically to a confirmed case, but a laboratory sample cannot be taken because the case is lost or dead or a sample has been taken but was not available for laboratory testing or was not viable for sufficient laboratory testing.
@@ -14,7 +15,7 @@ The type of test is captured in a companion form called the IDSR case-based labo
 
 Note that this form has two parts. One is completed by the referring health care worker and the other is completed by the lab. 
 
-## Synthetic data
+## Generating specimen collection and lab results synthetic data
 Synthetic data corresponding to each part of this form was generated and captured in two tables:
 
 _The specimen table_
@@ -25,7 +26,7 @@ _The lab results table_
 
 <img width="623" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/5aebfdce-8b92-46ed-be95-fa2821d1a3e6">
 
-## Synthetic data generation rules
+## Synthetic data generation rules for specimen collection and lab results
 As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites   (clinic, hospitals, commercial labs) that conducted PCR tests.
 
 On occasion these sites might conduct an antibody test.
@@ -34,7 +35,7 @@ As a rule the PCR test was considered "the gold standard".
 
 As a rule nasal swabs were the source of both the PCR tests at first and then the rapid antigen test later. The occasional antibody test used blood.
 
-## Mapping the synthetic source data to OMOP
+## Mapping the synthetic specimen and lab results source data to OMOP
 The source specimen table was mapped to the OMOP CDM SPECIMEN and OBSERVATION tables. The source lab results table was mostly mapped to to the OMOP CDM MEASUREMENT table.
 
 With MEASUREMENTs the best practice in the OMOP CDM is to use concepts from LOINC for the measurement_concept_id. The measurement_concept_id for first the PCR test and then the antigen test are as follows:
