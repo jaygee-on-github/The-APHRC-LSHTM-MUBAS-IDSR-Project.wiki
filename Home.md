@@ -1,1 +1,1 @@
-Welcome to the APHRC-LSHTM-IDSR-Project wiki!
+Welcome to the APHRC-LSHTM-MUBAS IDSR Project wiki!
