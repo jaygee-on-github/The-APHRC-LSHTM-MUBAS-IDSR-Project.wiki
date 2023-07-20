@@ -20,7 +20,7 @@ _From [The COVAX Facility: Interim Distribution Forecast](https://www.who.int/do
 
 Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-19-vaccination) had a hand in procuring and distributing COVID-19 vaccine doses across the African region.
 
-In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine probabilistically to each PERSON who received one or more vaccine doses.
+In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine probabilistically to each PERSON who received one or more vaccine doses. Note that in certain countries like Malawi the WHO CRF was amended to include the type of vaccine. This led us to think that in some countries we would and in other countries we wouldn't have to use the COVAX data during analysis.
 
 # Implementation
 INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. An OMOP ETL wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. See [this Wiki](https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/wiki/A-patient-level-prediction-study-of-testing-practices-used-in-the-IDSR-by-several-countries-in-the-Africa-region-during-the-pandemic:-the-protocol-covariates) for details on how certain IDSR CRFs were wrangled into instances of the OMOP CDM.
