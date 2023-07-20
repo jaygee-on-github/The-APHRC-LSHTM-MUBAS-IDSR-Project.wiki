@@ -5,6 +5,7 @@ In the IDSR a three tiered classification system is used -- suspected, probable,
 * **Probable case:** clear clinical picture (meets the clinical case definition) that is, patient will have typical clinical features of the illness or is linked epidemiologically to a confirmed case, but a laboratory sample cannot be taken because the case is lost or dead or a sample has been taken but was not available for laboratory testing or was not viable for sufficient laboratory testing.
 * **Confirmed case:** a suspected or confirmed case verified by laboratory analysis.
 
+# The source data
 The immediate case-based reporting form captures a suspected disease, presenting symptoms (that were added to the WHO CRF in many countries), some sample collection information, the lab results (positive, negative) and a confirmation (or not) of the initial classification based on these lab results.
 
 <img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/85ad402f-da51-464c-b0c3-5407c8a10b15">
