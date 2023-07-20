@@ -39,7 +39,7 @@ Synthetic data corresponding to each part of this form was generated and capture
 ### Mapping the "admission"
 The admission is mapped to one or more CONDITION_OCCURRENCEs, depending on whether presenting symptoms were captured or not. 
 
-The CONDITION_OCCURRENCE corresponding to the suspected disease (COVID-19) has a condition_concept_id corresponding to "Suspected COVID-19" in ATHENA (37311060). This is a concept from the SNOMED vocabulary. This CONDITION_OCCURRENCE has a condition_status_concept_id corresponding to "Admission diagnosis" in ATHENA (32890). This concept comes from the Condition Status vocabulary. This same CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" (32809). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
+The CONDITION_OCCURRENCE corresponding to the suspected disease (COVID-19) has a condition_concept_id corresponding to "Suspected COVID-19" in ATHENA ([37311060](https://athena.ohdsi.org/search-terms/terms/37311060)). This is a concept from the SNOMED vocabulary. This CONDITION_OCCURRENCE has a condition_status_concept_id corresponding to "Admission diagnosis" in ATHENA ([32890](https://athena.ohdsi.org/search-terms/terms/32890)). This concept comes from the Condition Status vocabulary. This same CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
 
 ### Mapping the synthetic specimen and lab results source data to OMOP
 The source specimen table was mapped to the OMOP CDM SPECIMEN and OBSERVATION tables. The source lab results table was mostly mapped to to the OMOP CDM MEASUREMENT table.
@@ -62,17 +62,17 @@ Here is the measurement_concept_id for the occasional antibody test:
 
 
 ### Mapping the outcome
-Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA (37311061). This concept comes from the SNOMED vocabulary. It subsumes many more specific COVID-19 related conditions, but not "Suspected COVID-19":
+Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA ([37311061](https://athena.ohdsi.org/search-terms/terms/37311061)). This concept comes from the SNOMED vocabulary. It subsumes many more specific COVID-19 related conditions, but not "Suspected COVID-19":
 
 <img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/36664a63-03d8-4dce-8150-eb3649298b62">
 
-The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" (32893). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" (32809). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
+The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" (32893). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
 
 # Research questions
 Using the IDSR framework, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
 
 ## Two target cohorts and four outcome cohorts
-As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 (3655973). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
+As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
 
 Each of these situations is a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
 
