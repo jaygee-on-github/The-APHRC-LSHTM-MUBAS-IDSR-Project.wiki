@@ -67,7 +67,7 @@ The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a 
 Using the IDSR framework, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
 
 ## Two target cohorts and four outcome cohorts
-As it turns out, the IDSR framework was employed in two situations -- the community and institutions. In the community a case was started when a person was suspected. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected. In each of these situations here was a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
+As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVIS-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected. Each of these situations is a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
 
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
 
