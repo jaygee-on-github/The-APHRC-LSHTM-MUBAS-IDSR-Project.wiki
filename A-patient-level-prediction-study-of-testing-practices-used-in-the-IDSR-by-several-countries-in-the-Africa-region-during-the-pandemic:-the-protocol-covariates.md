@@ -81,7 +81,7 @@ Each of these situations is a different target cohort. And for each target cohor
 ## Candidate covariates / predictors
 ATLAS, OHDSI's data analysis workbench, has a standard set it uses in predictive analyses. Seemingly, they are more in line with the risk factors we are accustomed to encounter in clinical research as opposed to population health research.
 
-With this in mind we asked a couple of chatbots (Bard, ChatGPT) whether domain knowledge counts in the selection of predictors in a predictive analysis. Both chatbots thought there was an advantage in choosing predictors based on our domain knowledge.
+With this in mind we asked a couple of chatbots (Bard, ChatGPT) whether domain knowledge counts in the selection of predictors in a predictive analysis. Both chatbots thought there was an advantage in choosing predictors based on our domain knowledge. Hit and miss covariates can sometimes contribute to "overfitting".
 
 
 
