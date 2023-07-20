@@ -10,7 +10,7 @@ This is consequential when it comes to COVID-19 because, in principle, it is nec
 # Methodology
 Under the circumstances, we considered a couple of strategies.
 
-In the first strategy we just assume someone is fully vaccinated if they have received two or more doses even though certain vaccines like Janssen COVID-19 Vaccine (Johnson & Johnson) are one-and-done.
+In the first strategy we just assume someone is fully vaccinated if they have received two or more doses even though certain vaccines like Janssen COVID-19 Vaccine (Johnson & Johnson) are "one-and-done".
 
 In the second strategy it is possible to augment the IDSR with country-specific information provided by [COVAX](https://www.who.int/initiatives/act-accelerator/covax):
 
