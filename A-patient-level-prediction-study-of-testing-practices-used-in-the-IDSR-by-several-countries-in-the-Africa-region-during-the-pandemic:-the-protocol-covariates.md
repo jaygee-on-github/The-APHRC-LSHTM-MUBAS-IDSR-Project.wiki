@@ -35,7 +35,7 @@ Synthetic data corresponding to each part of this form was generated and capture
 
 <img width="623" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/5aebfdce-8b92-46ed-be95-fa2821d1a3e6">
 
-## Mapping the data to OMOP
+## Mapping the source data to OMOP
 ### Mapping the "admission"
 The admission is mapped to one or more CONDITION_OCCURRENCEs, depending on whether presenting symptoms were captured or not. 
 
