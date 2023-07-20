@@ -6,11 +6,11 @@ In the IDSR a three tiered classification system is used -- suspected, probable,
 * **Confirmed case:** a suspected or confirmed case verified by laboratory analysis.
 
 # The source data
-The immediate case-based reporting form captures a suspected disease, presenting symptoms (that were added to the WHO CRF in many countries), some sample collection information, the type of test performed and the test results (positive, negative) and a confirmation (or not) of the initial classification based on these lab results.
+The immediate case-based reporting form captures a suspected disease, presenting symptoms (that were added to the WHO CRF in many countries), some sample collection information, the test results (positive, negative) and a confirmation (or not) of the initial classification based on these lab results.
 
 <img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/85ad402f-da51-464c-b0c3-5407c8a10b15">
 
-The type of test is captured in a companion form called the IDSR case-based laboratory reporting form:
+The type of test performed is captured in a companion form called the IDSR case-based laboratory reporting form:
 
 <img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/47588684-cec3-4af7-9ef0-ed4782f037a3">
 
