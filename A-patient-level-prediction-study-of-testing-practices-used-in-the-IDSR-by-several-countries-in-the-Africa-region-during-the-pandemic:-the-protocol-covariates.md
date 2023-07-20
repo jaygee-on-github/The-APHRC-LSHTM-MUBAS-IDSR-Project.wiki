@@ -19,18 +19,18 @@ Note that this form has two parts. One is completed by the referring health care
 ### Generating the "admission"
 Synthetic data corresponding to a suspected disease and presenting symptoms was generated and captured as follows:
 
-_The diagnosis and symptoms table_
+#### _The diagnosis and symptoms table_
 
 <img width="576" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8f328df1-8c7f-4251-959f-76807a585310">
 
 ### Generating specimen collection and lab results synthetic data
 Synthetic data corresponding to each part of this form was generated and captured in two tables:
 
-_The specimen table_
+#### _The specimen table_
 
 <img width="693" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/48a0e7f3-280a-4c4a-b21b-ad7153d1b7fa">
 
-_The lab results table_
+#### _The lab results table_
 
 <img width="623" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/5aebfdce-8b92-46ed-be95-fa2821d1a3e6">
 
