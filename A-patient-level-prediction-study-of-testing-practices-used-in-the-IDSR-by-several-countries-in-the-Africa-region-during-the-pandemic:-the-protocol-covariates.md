@@ -79,6 +79,9 @@ Each of these situations is a different target cohort. And for each target cohor
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
 
 ## Candidate covariates / predictors
+ATLAS, OHDSI's data analysis workbench, has a standard set it uses in predictive analyses. Seemingly, they are more in line with the risk factors we are accustomed to encounter in clinical research as opposed to population health research.
+
+With this in mind we asked a couple of chatbots (Bard, ChatGPT) whether domain knowledge counts in the selection of predictors in a predictive analysis. Both chatbots thought there was an advantage in choosing predictors based on our domain knowledge.
 
 
 
