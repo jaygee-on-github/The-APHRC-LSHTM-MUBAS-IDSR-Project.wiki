@@ -51,7 +51,7 @@ With MEASUREMENTs the best practice in the OMOP CDM is to use concepts from LOIN
 <img width="1057" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/2fc8ad59-c8c3-40a6-953f-541b134a2486">
 
 The selection of these measurement_concept_ids was based on the following considerations:
-* As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites   (clinic, hospitals, commercial labs) that conducted PCR tests.
+* As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites (clinic, hospitals, commercial labs) that conducted PCR tests.
 * On occasion these sites might conduct an antibody test.
 * As a rule the PCR test was considered "the gold standard".
 * As a rule nasal swabs were the source of both the PCR tests at first and then the rapid antigen test later. The occasional antibody test used blood.
@@ -66,7 +66,7 @@ Recall that the outcome corresponds to whether the initial classification was "c
 
 <img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/36664a63-03d8-4dce-8150-eb3649298b62">
 
-The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" (32893). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
+The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" ([32893](https://athena.ohdsi.org/search-terms/terms/32893)). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
 
 # Research questions
 Using the IDSR framework, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
