@@ -62,7 +62,7 @@ Here is the measurement_concept_id for the occasional antibody test:
 
 
 ### Mapping the outcome
-Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA ([37311061](https://athena.ohdsi.org/search-terms/terms/37311061)). This concept comes from the SNOMED vocabulary. It subsumes many more specific COVID-19 related conditions, but not "Suspected COVID-19":
+Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows in time the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA ([37311061](https://athena.ohdsi.org/search-terms/terms/37311061)). This concept comes from the SNOMED vocabulary. It subsumes many more specific COVID-19 related conditions, but not "Suspected COVID-19":
 
 <img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/36664a63-03d8-4dce-8150-eb3649298b62">
 
