@@ -20,10 +20,12 @@ _From [The COVAX Facility: Interim Distribution Forecast](https://www.who.int/do
 
 Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-19-vaccination) had a hand in procuring and distributing COVID-19 vaccine doses across the African region.
 
-In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy.
+In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine probabilistically to each PERSON who received one or more vaccine doses.
 
 # Implementation
-INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. OMOP wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. In this context INSPIRE is leveraging a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
+INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. An OMOP ETL wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. See [this Wiki]() for details on how certain IDSR CRFs were wrangled into instances of the OMOP CDM.
+
+In this context INSPIRE is leveraging a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
 Here the so-called target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
 
