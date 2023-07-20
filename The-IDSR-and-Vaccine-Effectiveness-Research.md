@@ -49,11 +49,11 @@ During the ETL each row in the source data was used to create a CDM DRUG_EXPOSUR
 ## DRUG_ERA
 In our vaccine effectiveness study we don't construct fully vaccinated, partially vaccinated and unvaccinated cohorts from the DRUG_EXPOSURE table. Instead in each OMOP CDM there are derived tables. One derived table is DRUG_ERA. It hosts a record for each drug a person takes based on the drug_concept_id in the DRUG_EXPOSURE table:
 
-<img width="782" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/51878e33-c5d6-490b-8b59-a7892dfbb901">
+<img width="775" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/75ed1003-0732-4907-a9ad-173ce6d60f74">
 
 _From [OMOP CDM 5.4 Standardized Elements](https://ohdsi.github.io/CommonDataModel/cdm54.html#Standardized_Derived_Elements)_
 
-Mostly it is this table that we go to in order to construct the fully vaccinated, partially vaccinated and unvaccinated cohorts we will use as "treatments" in our emulated clinical trial.
+Mostly it is this table and its drug_exposure_count that we go to in order to construct the fully vaccinated, partially vaccinated and unvaccinated cohorts we will use as "treatments" in our emulated clinical trial.
 
 
 
