@@ -56,6 +56,11 @@ The selection of these measurement_concept_ids was based on the following consid
 * As a rule the PCR test was considered "the gold standard".
 * As a rule nasal swabs were the source of both the PCR tests at first and then the rapid antigen test later. The occasional antibody test used blood.
 
+Here is the measurement_concept_id for the occasional antibody test:
+
+<img width="1062" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/447e36be-97ba-44aa-9388-6e6f642e7ef6">
+
+
 ### Mapping the outcome
 Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA (37311061). This concept comes from the SNOMED vocabulary. It subsumes many more specific COVID-19 related conditions, but not "Suspected COVID-19":
 
