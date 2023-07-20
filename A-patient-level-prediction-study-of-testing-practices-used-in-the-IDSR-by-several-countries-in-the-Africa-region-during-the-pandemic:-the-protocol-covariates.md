@@ -5,7 +5,7 @@ In the IDSR a three tiered classification system is used -- suspected, probable,
 * **Probable case:** clear clinical picture (meets the clinical case definition) that is, patient will have typical clinical features of the illness or is linked epidemiologically to a confirmed case, but a laboratory sample cannot be taken because the case is lost or dead or a sample has been taken but was not available for laboratory testing or was not viable for sufficient laboratory testing.
 * **Confirmed case:** a suspected or confirmed case verified by laboratory analysis.
 
-The immediate case-based reporting form captures the final classification together with some sample collection information and the lab results (positive, negative). 
+The immediate case-based reporting form captures a suspected disease, presenting symptoms (that were added to the WHO CRF in many countries), some sample collection information, the lab results (positive, negative) and a confirmation (or not) of the initial classification based on these lab results.
 
 <img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/85ad402f-da51-464c-b0c3-5407c8a10b15">
 
@@ -15,7 +15,15 @@ The type of test is captured in a companion form called the IDSR case-based labo
 
 Note that this form has two parts. One is completed by the referring health care worker and the other is completed by the lab. 
 
-## Generating specimen collection and lab results synthetic data
+## Creating the synthetic source data
+### Generating the "admission"
+Synthetic data corresponding to a suspected disease and presenting symptoms was generated and captured as follows:
+
+_The diagnosis and symptoms table_
+
+<img width="576" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8f328df1-8c7f-4251-959f-76807a585310">
+
+### Generating specimen collection and lab results synthetic data
 Synthetic data corresponding to each part of this form was generated and captured in two tables:
 
 _The specimen table_
@@ -26,16 +34,13 @@ _The lab results table_
 
 <img width="623" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/5aebfdce-8b92-46ed-be95-fa2821d1a3e6">
 
-## Synthetic data generation rules for specimen collection and lab results
-As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites   (clinic, hospitals, commercial labs) that conducted PCR tests.
+## Mapping the data to OMOP
+### Mapping the "admission"
+The admission is mapped to one or more CONDITION_OCCURRENCEs, depending on whether presenting symptoms were captured or not. 
 
-On occasion these sites might conduct an antibody test.
+The CONDITION_OCCURRENCE corresponding to the suspected disease (COVID-19) has a condition_concept_id corresponding to "Suspected COVID-19" in ATHENA (37311060). This is a concept from the SNOMED vocabulary. This CONDITION_OCCURRENCE has a condition_status_concept_id corresponding to "Admission diagnosis" in ATHENA (32890). This concept comes from the Condition Status vocabulary. This same CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" (32809). This is the concept for a Case Report Form in the Type Concept vocabulary. 
 
-As a rule the PCR test was considered "the gold standard".
-
-As a rule nasal swabs were the source of both the PCR tests at first and then the rapid antigen test later. The occasional antibody test used blood.
-
-## Mapping the synthetic specimen and lab results source data to OMOP
+### Mapping the synthetic specimen and lab results source data to OMOP
 The source specimen table was mapped to the OMOP CDM SPECIMEN and OBSERVATION tables. The source lab results table was mostly mapped to to the OMOP CDM MEASUREMENT table.
 
 With MEASUREMENTs the best practice in the OMOP CDM is to use concepts from LOINC for the measurement_concept_id. The measurement_concept_id for first the PCR test and then the antigen test are as follows:
@@ -44,6 +49,17 @@ With MEASUREMENTs the best practice in the OMOP CDM is to use concepts from LOIN
 
 <img width="1057" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/2fc8ad59-c8c3-40a6-953f-541b134a2486">
 
+The selection of these measurement_concept_ids was based on the following considerations:
+* As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites   (clinic, hospitals, commercial labs) that conducted PCR tests.
+* On occasion these sites might conduct an antibody test.
+* As a rule the PCR test was considered "the gold standard".
+* As a rule nasal swabs were the source of both the PCR tests at first and then the rapid antigen test later. The occasional antibody test used blood.
+
+### Mapping the outcome
+Recall that the outcome corresponds to whether the initial classification was "confirmed" or not. In the OMOP CDM this amounts to another CONDITION_OCCURRENCE. This one follows the admission CONDITION_OCCURRENCE(s). It has a condition_concept_id corresponding to "COVID_19" in ATHENA (37311061). This concept comes from the SNOMED vocabulary. 
+
+The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" (32893). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" (32809). This is the concept for a Case Report Form in the Type Concept vocabulary. 
+
 # Research questions
 Using the IDSR framework, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
 
@@ -51,8 +67,6 @@ Using the IDSR framework, what practices did countries follow when they confirme
 As it turns out, the IDSR framework was employed in two situations -- the community and institutions. In the community a case was started when a person was suspected. On the other hand uncertain institutions like jails, schools and hospitals more or less everyone was suspected. In each of these situations here was a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
 
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
-
-## More on Target and Outcome Cohorts
 
 ## Candidate covariates / predictors
 
