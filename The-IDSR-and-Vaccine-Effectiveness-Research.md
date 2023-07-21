@@ -1,4 +1,4 @@
-# Statement of the problem
+# Introduction and statement of the problem
 In vaccine effectiveness research we might compare the incidence of a disease across three groups -- the fully vaccinated, the partially vaccinated and the unvaccinated.
 
 However, the IDSR Immediate Case-based Reporting Form used in the African Region does not actually capture they type of vaccine a person received:
@@ -7,7 +7,7 @@ However, the IDSR Immediate Case-based Reporting Form used in the African Region
 
 This is consequential when it comes to COVID-19 because, in principle, it is necessary to know not just the number of doses but also the vaccine type in order to determine if a vaccinated COVID-19 IDSR case is either fully or partially vaccinated based on the number of vaccine does received and the date of last vaccination.
 
-# Methodology
+# Limitations
 Under the circumstances, we considered a couple of strategies.
 
 In the first strategy we just assume someone is fully vaccinated if they have received two or more doses even though certain vaccines like Janssen COVID-19 Vaccine (Johnson & Johnson) are "one-and-done".
@@ -20,17 +20,25 @@ _From [The COVAX Facility: Interim Distribution Forecast](https://www.who.int/do
 
 Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-19-vaccination) had a hand in procuring and distributing COVID-19 vaccine doses across the African region.
 
-In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine probabilistically to each PERSON who received one or more vaccine doses. Note that in certain countries like Malawi the WHO CRF was amended to include the type of vaccine. This led us to think that in some countries we would and in other countries we wouldn't have to use the COVAX data during analysis.
+In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine type probabilistically to each PERSON who received one or more vaccine doses. Note that in certain countries like Malawi the WHO CRF was amended to include the type of vaccine. This led us to think that in some countries we would and in other countries we wouldn't have to use the COVAX data during analysis.
 
-# Implementation
+# Methodology
+## Introduction
 INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. An OMOP ETL wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. See [this Wiki](https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/wiki/A-patient-level-prediction-study-of-testing-practices-used-in-the-IDSR-by-several-countries-in-the-Africa-region-during-the-pandemic:-the-protocol-covariates) for details on how certain IDSR CRFs were wrangled into instances of the OMOP CDM.
 
-In this context INSPIRE is leveraging a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
+## The study design
+To conduct a vaccine effectiveness study using local IDSR datasets wrangled into several OMOP CDMs, INSPIRE leverages a specific study design from the ATLAS data analysis workbench. The design is a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
-Here the so-called target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
+## Design specifics
+In the cohort method design there is a target cohort, one or more comparator cohorts and one or more outcome cohorts.
 
-The outcome cohort are folks who measure/test positive for COVID-19 in either saliva or blood after the “treatment”.
+Here the target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
 
+Target and comparator cohorts both share one other characteristic in additional to vaccine status: they entered the study and were "visited" not because of any observed signs or symptoms. Instead they were at risk because there lived or worked institutions like jails, schools and hospitals. Indeed, during the pandemic the IDSR was used with two populations. Either people were suspected of having COVID-19 because of signs and symptoms. Or people were not suspected but were at risk because of their situation. In this study we look at the outcome(s) of at risk people who were either fully vaccinated, partially vaccinated or unvaccinated.
+
+More specifically, the outcome cohort are folks who measure/test positive for COVID-19 in either saliva or blood after the “treatment”. Alternatively, an outcome cohort might be the persons who were found dead.
+
+# Study execution
 The way INSPIRE approaches study conduct is first to specify and test a study design using synthetic data. Next, working with our partners in the network study, we adjust the initial design so it will work with real data.
 
 In this vaccine effectiveness research we first generate a source synthetic dataset based on the IDSR immediate case-based reporting form AND a COVAX Facility Interim Distribution Forecast. Next we ETL this synthetic dataset into an OMOP CDM instance. Then, we conduct an OHDSI population effect estimation study using its cohort method design. It is an emulated clinical trial.
