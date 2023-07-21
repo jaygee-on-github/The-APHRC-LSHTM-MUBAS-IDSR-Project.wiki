@@ -29,7 +29,7 @@ INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across s
 ## The study design
 To conduct a vaccine effectiveness study using local IDSR datasets wrangled into several OMOP CDMs, INSPIRE leverages a specific study design from the ATLAS data analysis workbench. The design is a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
-## Design specifics
+## Design details
 In the cohort method design there is a target cohort, one or more comparator cohorts and one or more outcome cohorts.
 
 Here the target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
