@@ -38,10 +38,10 @@ Target and comparator cohorts both share one other characteristic in additional 
 
 More specifically, the outcome cohort are folks who measure/test positive for COVID-19 in either saliva or blood after the “treatment”. Alternatively, an outcome cohort might be the persons who were found dead.
 
-### The model used
+## The model used
 The choice of model specifies, among others, the type of outcome model. For example, we could use a logistic regression, which evaluates whether or not the outcome has occurred, and produces an odds ratio. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
-### Propensity scoring
+## Propensity scoring
 Propensity scoring controls for measured confounders. Using the model, we determine the likelihood that a person will receive a certain treatment (vaccination status) based on a set of covariates. These covariate confound random selection. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
 To adjust for differences between the treatment groups several adjustment strategies can be used, such as stratification, matching, or weighting by the propensity score, or by adding baseline characteristics to the outcome model. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
