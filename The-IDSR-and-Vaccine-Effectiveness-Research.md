@@ -52,7 +52,7 @@ The way INSPIRE approaches study conduct is first to specify and test a study de
 In this vaccine effectiveness research we first generate a source synthetic dataset based on the IDSR immediate case-based reporting form AND a COVAX Facility Interim Distribution Forecast. Next we ETL this synthetic dataset into an OMOP CDM instance. Then, we conduct an OHDSI population effect estimation study using its cohort method design. It is an emulated clinical trial.
 
 ## Mapping the source data into the OMOP CDM
-The CDM is composed of "clinical domains". Each domain hosts a type of occurrence -- e.g. CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, MEASUREMENT, OBSERVATION and so forth. The CDM also includes a VISIT_OCCURRENCE. This occurrence serves as an umbrella for all the other occurrences in the course of a single visit. In OMOP there may be a succession of visits each of which is associated with a set of conditions, procedures, drugs, tests and so forth. In the context of the IDSR, we might open successively several cases on the same person. Each of those cases is represented as a VISIT_OCCURRENCE.
+The CDM is composed of "clinical domains". Each domain hosts a type of occurrence -- e.g. CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, MEASUREMENT, OBSERVATION and so forth. The CDM also includes a VISIT_OCCURRENCE. This occurrence serves as an umbrella for all the other occurrences in the course of a single visit. In OMOP there may be a succession of visits each of which is associated with a set of conditions, procedures, drugs, tests and so forth. In the context of the IDSR, we might open successively several cases on the same person. Each of those case might be a successive episode of COVID-19. Each of those cases is represented as a VISIT_OCCURRENCE.
 
 In the synthetic OMOP CDM instance, INSPIRE only created one case (VISIT_OCCURRENCE) per person.
 
@@ -70,6 +70,11 @@ In our vaccine effectiveness study we don't construct fully vaccinated, partiall
 _From [OMOP CDM 5.4 Standardized Elements](https://ohdsi.github.io/CommonDataModel/cdm54.html#Standardized_Derived_Elements)_
 
 Mostly it is this table and its drug_exposure_count that we go to in order to construct the fully vaccinated, partially vaccinated and unvaccinated cohorts we will use as "treatments" in our emulated clinical trial.
+
+Note that DRUG_ERAs as a rule end when the gap between DRUG_EXPOSUREs exceed 30 days. The use case motivating this rule is a prescription that targets one or more conditions that a person takes many times in the course of a month. With vaccines the efficacy of a single dose may last many months. So we are tweaking the DRUG_ERA SQL that is routinely run with DRUG_EXPOSUREs to account for this population health use case.
+
+## The analysis
+The analysis executes the design as specified in OHDSI's ATLAS data analysis workbench for emulated clinical trials. The analysis may be modified many times by making a succession of small changes in either the cohort definitions or the model (including covariate settings, propensity score adjustment and the outcome model (logistic regression, Cox regression, etc)) that makes up the design. In this process we are able to observe and compare the [sensitivity](https://en.wikipedia.org/wiki/Sensitivity_analysis) of several designs first in our synthetic data and then across CDM instances in a network study.
 
 
 
