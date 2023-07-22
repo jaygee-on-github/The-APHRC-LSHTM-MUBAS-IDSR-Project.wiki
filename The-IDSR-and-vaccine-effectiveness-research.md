@@ -42,9 +42,9 @@ More specifically, the outcome cohort are folks who measure/test positive for CO
 The choice of model specifies, among other things covariate settings, propensity score adjustment and the outcome model (logistic regression, Cox regression, etc.) For example, we could use a logistic regression, which evaluates whether or not the outcome has occurred, and produces an odds ratio. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
 ### Propensity scoring
-Propensity scoring controls for measured confounders. Using a model, we determine the likelihood that a person will receive a certain treatment (vaccination status) based on a set of covariates. These covariate confound random selection. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
+Propensity scoring controls for measured confounders. Using a model, we determine the likelihood that a person will receive a certain treatment (vaccination status) based on a set of covariates. These covariates are random selection confounders. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
-To adjust for differences between the treatment groups several adjustment strategies can be used, such as stratification, matching, or weighting by the propensity score, or by adding baseline characteristics to the outcome model. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
+To adjust for these likelihood differences between the treatment groups, several adjustment strategies can be used, such as stratification, matching, or weighting by the propensity score, or by adding baseline characteristics like demographics to the outcome model. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
 # INSPIRE best practices
 The way INSPIRE approaches study conduct is first to specify and test a study design using synthetic data. Next, working with our partners in the network study, we adjust the initial design so it will work with real data.
