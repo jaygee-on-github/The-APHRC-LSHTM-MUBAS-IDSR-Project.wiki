@@ -29,7 +29,7 @@ INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across s
 ## The study design
 To conduct a vaccine effectiveness study using local IDSR datasets wrangled into several OMOP CDMs, INSPIRE leverages a specific study design from the ATLAS data analysis workbench. The design is a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
-## Design details
+## Cohorts
 In the cohort method design there is a target cohort, one or more comparator cohorts and one or more outcome cohorts.
 
 Here the target cohort is fully vaccinated persons. In this research question there are two “comparator cohorts” — partially vaccinated persons and unvaccinated persons.
@@ -38,15 +38,15 @@ Target and comparator cohorts both share one other characteristic in additional 
 
 More specifically, the outcome cohort are folks who measure/test positive for COVID-19 in either saliva or blood after the “treatment”. Alternatively, an outcome cohort might be the persons who were found dead.
 
-## The model used
-The choice of model specifies, among others, the type of outcome model. For example, we could use a logistic regression, which evaluates whether or not the outcome has occurred, and produces an odds ratio. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
+## The model
+The choice of model specifies, among other things covariate settings, propensity score adjustment and the outcome model (logistic regression, Cox regression, etc.) For example, we could use a logistic regression, which evaluates whether or not the outcome has occurred, and produces an odds ratio. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
-## Propensity scoring
+### Propensity scoring
 Propensity scoring controls for measured confounders. Using a model, we determine the likelihood that a person will receive a certain treatment (vaccination status) based on a set of covariates. These covariate confound random selection. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
 To adjust for differences between the treatment groups several adjustment strategies can be used, such as stratification, matching, or weighting by the propensity score, or by adding baseline characteristics to the outcome model. _See [the cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod)._
 
-# Study execution
+# INSPIRE best practices
 The way INSPIRE approaches study conduct is first to specify and test a study design using synthetic data. Next, working with our partners in the network study, we adjust the initial design so it will work with real data.
 
 In this vaccine effectiveness research we first generate a source synthetic dataset based on the IDSR immediate case-based reporting form AND a COVAX Facility Interim Distribution Forecast. Next we ETL this synthetic dataset into an OMOP CDM instance. Then, we conduct an OHDSI population effect estimation study using its cohort method design. It is an emulated clinical trial.
