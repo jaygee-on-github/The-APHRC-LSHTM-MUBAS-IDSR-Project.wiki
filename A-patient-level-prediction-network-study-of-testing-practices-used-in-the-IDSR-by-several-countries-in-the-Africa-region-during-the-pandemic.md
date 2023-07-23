@@ -77,6 +77,8 @@ To this end we put together a protocol using OHDSI off the shelf standardised an
 
 <img width="500" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
 
+Here you can see a schema.org JSON-LD description of our MedicalObservationStudy and its protocol. This figure comes from the MedicalObservationalStudy upper model. It is only partially instantiated.
+
 ## Two target cohorts and four outcome cohorts
 As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
 
