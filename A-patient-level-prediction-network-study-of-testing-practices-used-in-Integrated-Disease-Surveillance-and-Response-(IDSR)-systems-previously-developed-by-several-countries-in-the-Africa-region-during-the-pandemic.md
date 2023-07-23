@@ -8,11 +8,11 @@ In the IDSR a three tiered classification system is used -- suspected, probable,
 # The source data
 The immediate case-based reporting form captures a suspected disease, presenting symptoms (that were added to the WHO CRF in many countries), some sample collection information, the test results (positive, negative) and a confirmation (or not) of the initial classification based on these lab results.
 
-<img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/85ad402f-da51-464c-b0c3-5407c8a10b15">
+<img width="500" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/85ad402f-da51-464c-b0c3-5407c8a10b15">
 
 The type of test performed is captured in a companion form called the IDSR case-based laboratory reporting form:
 
-<img width="421" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/47588684-cec3-4af7-9ef0-ed4782f037a3">
+<img width="500" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/47588684-cec3-4af7-9ef0-ed4782f037a3">
 
 Note that this form has two parts. One is completed by the referring health care worker and the other is completed by the lab. 
 
@@ -46,9 +46,9 @@ The source specimen table was mapped to the OMOP CDM SPECIMEN and OBSERVATION ta
 
 With MEASUREMENTs the best practice in the OMOP CDM is to use concepts from LOINC for the measurement_concept_id. The measurement_concept_id for first the PCR test and then the antigen test are as follows:
 
-<img width="1057" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/7f130244-7009-4f66-a326-e34ccee749c3">
+<img width="900" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/7f130244-7009-4f66-a326-e34ccee749c3">
 
-<img width="1057" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/2fc8ad59-c8c3-40a6-953f-541b134a2486">
+<img width="900" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/2fc8ad59-c8c3-40a6-953f-541b134a2486">
 
 The selection of these measurement_concept_ids was based on the following considerations:
 * As a rule the at home rapid antigen test was not available early on in the pandemic. Instead there were sites (clinic, hospitals, commercial labs) that conducted PCR tests.
@@ -58,7 +58,7 @@ The selection of these measurement_concept_ids was based on the following consid
 
 Here is the measurement_concept_id for the occasional antibody test:
 
-<img width="1062" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/447e36be-97ba-44aa-9388-6e6f642e7ef6">
+<img width="900" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/447e36be-97ba-44aa-9388-6e6f642e7ef6">
 
 
 ### Mapping the outcome
@@ -77,7 +77,7 @@ To this end we put together a protocol using OHDSI off the shelf standardised an
 
 <img width="500" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
 
-Here you can see a schema.org JSON-LD description of our MedicalObservationStudy and its protocol. This figure comes from the MedicalObservationalStudy upper model. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
+Here you can see a schema.org JSON-LD description of our [MedicalObservationStudy](https://schema.org/MedicalObservationalStudy) and its protocol. This figure comes from the MedicalObservationalStudy upper model. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
 
 ## Two target cohorts and four outcome cohorts
 As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
