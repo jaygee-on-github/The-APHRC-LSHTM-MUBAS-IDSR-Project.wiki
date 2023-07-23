@@ -1,4 +1,4 @@
-# Background
+# The integrated disease surveillance and response (IDSR) way
 ## A three tiered classification system that turns on specimen collection and lab results
 In the IDSR a three tiered classification system is used -- suspected, probable, confirmed:
 * **Suspected case:** indicative clinical picture, that is, patient will have fewer or atypical clinical features without being a confirmed or a probable case.
@@ -68,8 +68,14 @@ Recall that the outcome corresponds to whether the initial classification was "c
 
 The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a condition_type_concept_id. The condition_status_concept_id corresponds to "Confirmed Diagnosis" ([32893](https://athena.ohdsi.org/search-terms/terms/32893)). "Confirmed Diagnosis" is a concept in the Condition Status vocabulary. This CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
 
-# Research questions
-Using the IDSR framework, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
+# Research questions and the protocol
+Once the IDSR has been standardised, it can be used in support of one or more network observational studies. Each study has a research question and a protocol. In the context of OHDSI and its data analysis workbench, we develop a protocol to answer a research question by choosing and using one or more OHDSI [standardised analyses](https://ohdsi.github.io/TheBookOfOhdsi/StudySteps.html#standardized-analyses).
+
+One research question we had was how well did the IDSR do in the pandemic or, again, how useful was its there tiered classification system during a _**pandemic**_? More specifically, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
+
+To this end we put together a protocol using OHDSI off the shelf standardised analyses:
+
+<img width="500" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
 
 ## Two target cohorts and four outcome cohorts
 As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the community and institutions. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
