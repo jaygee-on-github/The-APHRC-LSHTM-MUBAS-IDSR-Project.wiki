@@ -98,7 +98,7 @@ With this in mind we asked a couple of chatbots (Bard, ChatGPT) whether domain k
 
 These considerations have led us to include some [social determinants of health](https://health.gov/healthypeople/priority-areas/social-determinants-health) (SDoH) as covariates. More specifically, we are including several UN Sustainable Development Goal (SDG) 3 indicators. Recall that the SDG 3 goal is to "ensure healthy lives and promote well-being for all at all ages". And recall that here are some indicators the UN computes periodically in connection with SDG 3:
 
-<img width="640" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/069207a1-feee-4d54-9be6-e428c9fa32b6">
+<img width="546" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/bae9bf57-a5ad-49e7-aa2b-4e4f20c41142">
 
 These and other UN SDG 3 indicators are _**place-based**_: they are calculated / disaggregated at subnational levels. Using a technique called _**spatiotemporal joins**_ through which time constrained place-based variables can be joined with person-level location history information from the OMOP CDM, OHDSI, in a new feature still in development, creates person-level EXPOSURE_OCCURRENCEs for analysis. In our protocol, we use these and other EXPOSURE_OCCURRENCEs as covariates. 
 
