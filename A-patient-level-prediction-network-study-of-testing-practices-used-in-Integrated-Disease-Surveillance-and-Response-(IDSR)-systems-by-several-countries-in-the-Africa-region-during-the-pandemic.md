@@ -80,21 +80,29 @@ To this end we put together a protocol using OHDSI off the shelf standardised an
 Here you can see a schema.org JSON-LD description of our [MedicalObservationalStudy](https://schema.org/MedicalObservationalStudy) and its protocol. This figure comes from the MedicalObservationalStudy upper model. The protocol includes some predictive analyses and the construction of some indicators. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. The profile is not shown here. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
 
 ## Two target cohorts and four outcome cohorts
-As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the _**community**_ and _**institutions**_. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "At an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
+As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the _**community**_ and _**institutions**_. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "at an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
 
 Each of these situations is a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
 
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
 
+In this protocol for each of two populations -- a community cohort and an institutional cohort -- we consider the predictors of four mutually exclusive outcomes.
+
 ## Candidate covariates / predictors
-ATLAS, OHDSI's data analysis workbench, has a standard set it uses in predictive analyses. Seemingly, they are more in line with the risk factors we are accustomed to encounter in clinical research as opposed to population health research like pre-existing conditions.
+ATLAS, OHDSI's data analysis workbench, has a standard set it uses in predictive analyses. Seemingly, they are more in line with the risk factors we are accustomed to encounter in clinical research like pre-existing conditions as opposed to conditions and risk factors we might include in population health research.
 
 With this in mind we asked a couple of chatbots (Bard, ChatGPT) whether domain knowledge counts in the selection of predictors in a predictive analysis. Both chatbots thought there was an advantage in choosing predictors based on our domain knowledge. The reasoning seems to go like this:
 
 * Taking a dragnet approach with covariates opens the door to the [curse of dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality), depending on the volume of the data.
 * The curse of dimensionality can lead to [overfitting](https://en.wikipedia.org/wiki/Overfitting).
 
-These considerations have led us to include some [social determinants of health](https://health.gov/healthypeople/priority-areas/social-determinants-health) (SDoH) as covariates. More specifically, we are including several [WHO Sustainable Development Goal 3](https://www.who.int/europe/about-us/our-work/sustainable-development-goals/targets-of-sustainable-development-goal-3) indicators that can be calculated / disaggregated at subnational levels using a technique called spatiotemporal joins through which time constrained place-based variables can be joined with person-level location history information to produce yet another domain in the OMOP CDM called EXPOSURE_OCCURRENCEs.
+These considerations have led us to include some [social determinants of health](https://health.gov/healthypeople/priority-areas/social-determinants-health) (SDoH) as covariates. More specifically, we are including several UN Sustainable Development Goal (SDG) 3 indicators. Recall that the SDG 3 goal is to "ensure healthy lives and promote well-being for all at all ages". And recall that here are some indicators the UN computes periodically in connection with SDG 3:
+
+<img width="640" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/069207a1-feee-4d54-9be6-e428c9fa32b6">
+
+These and other UN SDG 3 indicators are _**place-based**_: they are calculated / disaggregated at subnational levels. Using a technique called _**spatiotemporal joins**_ through which time constrained place-based variables can be joined with person-level location history information from the OMOP CDM, OHDSI, in a new feature still in development, creates person-level EXPOSURE_OCCURRENCEs for analysis. In our protocol, we use these and other EXPOSURE_OCCURRENCEs as covariates. 
+
+Note that it is INSPIRE's goal to create a battery of these and/or other SDoH indicators for use in population health research.
 
 
 
