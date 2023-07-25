@@ -41,6 +41,8 @@ The admission is mapped to one or more CONDITION_OCCURRENCEs, depending on wheth
 
 The CONDITION_OCCURRENCE corresponding to the suspected disease (COVID-19) has a condition_concept_id corresponding to "Suspected COVID-19" in ATHENA ([37311060](https://athena.ohdsi.org/search-terms/terms/37311060)). This is a concept from the SNOMED vocabulary. This CONDITION_OCCURRENCE has a condition_status_concept_id corresponding to "Admission diagnosis" in ATHENA ([32890](https://athena.ohdsi.org/search-terms/terms/32890)). This concept comes from the Condition Status vocabulary. This same CONDITION_OCCURRENCE takes a condition_type_concept_id in line with its "provenance" ([32809](https://athena.ohdsi.org/search-terms/terms/32809)). This is the concept for a "Case Report Form" in the Type Concept vocabulary. 
 
+Alternatively, the condition_concept_id can be "At an increased risk to exposure by Severe acute respiratory system corona virus 2". See [below](https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/wiki/A-patient-level-prediction-network-study-of-testing-practices-used-in-Integrated-Disease-Surveillance-and-Response-%28IDSR%29-systems-by-several-countries-in-the-Africa-region-during-the-pandemic/_edit#two-target-cohorts-and-four-outcome-cohorts) for details.
+
 ### Mapping the synthetic specimen and lab results source data to OMOP
 The source specimen table was mapped to the OMOP CDM SPECIMEN and OBSERVATION tables. The source lab results table was mostly mapped to to the OMOP CDM MEASUREMENT table.
 
