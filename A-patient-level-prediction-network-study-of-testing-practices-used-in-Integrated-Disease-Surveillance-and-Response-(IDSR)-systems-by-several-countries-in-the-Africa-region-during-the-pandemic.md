@@ -110,6 +110,8 @@ In summary:
 
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a11e6c64-6034-49e3-ae69-75bd6cfd20d1">
 
+_Project summary_
+
 
 
 
