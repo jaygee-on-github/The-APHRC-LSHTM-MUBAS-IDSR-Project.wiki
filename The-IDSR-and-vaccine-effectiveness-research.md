@@ -14,11 +14,11 @@ In the first strategy we just assume someone is fully vaccinated if they have re
 
 In the second strategy it is possible to augment the IDSR with country-specific information provided by [COVAX](https://www.who.int/initiatives/act-accelerator/covax):
 
-<img width="786" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/b498df19-01f8-43ac-9867-84e9e39c36ce">
+<img width="750" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/ec71f814-8bb4-48e9-aa26-43654ec5b92d">
 
-_From [The COVAX Facility: Interim Distribution Forecast](https://www.who.int/docs/default-source/coronaviruse/act-accelerator/covax/covax-interim-distribution-forecast.pdf?sfvrsn=7889475d_5)_
+_From the WHO Africa COVID-19 dashboard_
 
-Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-19-vaccination) had a hand in procuring and distributing COVID-19 vaccine doses across the African region.
+Recall that [COVAX](https://www.afro.who.int/news/new-push-drive-africas-covid-19-vaccination) had a hand in procuring and distributing COVID-19 vaccine doses across the African region. This dashboard includes both the COVAX procurements and the non-COVAX procurements.
 
 In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second strategy: we assigned a vaccine type probabilistically to each PERSON who received one or more vaccine doses. Note that in certain countries like Malawi the WHO CRF was amended to include the type of vaccine. This led us to think that in some countries we would and in other countries we wouldn't have to use the COVAX data during analysis.
 
