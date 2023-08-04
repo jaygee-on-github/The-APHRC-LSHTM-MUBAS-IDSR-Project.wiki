@@ -26,7 +26,10 @@ In a proof-of-concept [INSPIRE](https://aphrc.org/inspire/) adopted the second s
 ## Introduction
 INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across several countries using OHDSI's OMOP CDM and its ATLAS data analysis workbench. An OMOP ETL wrangles source data into a standard format and the ATLAS data analysis workbench runs on top of OMOP. See [this Wiki](https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/wiki/A-patient-level-prediction-study-of-testing-practices-used-in-the-IDSR-by-several-countries-in-the-Africa-region-during-the-pandemic:-the-protocol-covariates) for details on how certain IDSR CRFs were wrangled into instances of the OMOP CDM.
 
-## The study design
+## The PROVE analysis plan
+The [statistical analysis plan](https://www.dropbox.com/scl/fi/rd80u86tpr2k6d79x0v2c/Statistical-analysis-Plan-English.pdf?rlkey=gbdn67byblhlnd9dambpmx7kw&dl=0) covers the objectives of assessing the Covid-19 vaccine effectiveness, Vaccine uptake determinants, and impact of pandemic on Health programs in Africa, carried out in African Union member states. This statistical analysis plan is written in support of, and is entirely consistent with the full trial protocol.
+
+## The study design in ATLAS
 To conduct a vaccine effectiveness study using local IDSR datasets wrangled into several OMOP CDMs, INSPIRE leverages a specific study design from the ATLAS data analysis workbench. The design is a type of population effect estimation OHDSI and ATLAS provides called the [cohort method design](https://ohdsi.github.io/TheBookOfOhdsi/PopulationLevelEstimation.html#CohortMethod). It is also referred to as an “[emulated clinical trial](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2023/05/hernanrobins_WhatIf_14may23.pdf)”.
 
 ## Cohorts
