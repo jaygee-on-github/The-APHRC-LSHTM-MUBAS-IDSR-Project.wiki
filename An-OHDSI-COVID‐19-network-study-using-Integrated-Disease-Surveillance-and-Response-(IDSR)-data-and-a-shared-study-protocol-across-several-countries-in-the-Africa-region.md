@@ -81,25 +81,19 @@ One research question we had in the protocol was how well did the IDSR do in the
 
 To undertake this and other research questions in the protocol, we specified a set of analyses using the OHDSI ATLAS data analysis workbench:
 
+### Descriptive Analysis of Two IDSR Populations
 <img width="900" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/4097cd4c-9f68-4ab2-a799-0de936a69b15">
 
-_Descriptive Analysis of Two IDSR Populations_
-
-
+### Incidence Analysis of Two IDSR Populations
 <img width="750" alt="Incidence Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8bf84062-0802-43c0-a593-38c1b2748226">
 
-_Incidence Analysis of Two IDSR Populations_
-
-
+### Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
 <img width="900" alt="Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/95f34107-e6fd-4888-b550-81c982ef719b">
 
-_Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed_
-
-
+### Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
 <img width="900" alt="Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/d92b81a5-a721-48bf-88c3-3323e17bf034">
 
-_Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed_
-
+### Discussion
 Human and machine readable versions of each analysis are stored in a GitHUB and referenced by a schema.org JSON-LD MedicalObservationalStudy shared with the MoHs of the several countries who are participating in the network study. Each MoH will run the same analysis with their own IDSR data.
 
 <img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
