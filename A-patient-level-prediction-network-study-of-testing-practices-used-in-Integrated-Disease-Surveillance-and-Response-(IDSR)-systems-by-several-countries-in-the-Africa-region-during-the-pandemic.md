@@ -73,22 +73,38 @@ The outcome CONDITION_OCCURRENCE also takes a condition_status_concept_id and a 
 # Research questions and the protocol
 Once the IDSR has been standardised, it can be used in support of one or more network observational studies. Each study has a research question and a protocol. In the context of OHDSI and its data analysis workbench, we develop a protocol to answer a research question by choosing and using one or more OHDSI [standardised analyses](https://ohdsi.github.io/TheBookOfOhdsi/StudySteps.html#standardized-analyses).
 
-One research question we had was how well did the IDSR do in the pandemic or, again, how useful was its three tiered classification system during a _**pandemic**_ as opposed to the _**epidemics**_ it may have been designed to surveil in the past? More specifically, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
+[Here](https://www.dropbox.com/scl/fi/wslnq1921vvbwwsjxhudy/PEACH-protocol.docx?rlkey=tvtfqrolsz7it8v5nbv6q92m1&dl=0) is the protocol
 
-To this end we put together a protocol using OHDSI off the shelf standardised analyses:
+One research question we had in the protocol was how well did the IDSR do in the pandemic or, again, how useful was its three tiered classification system during a _**pandemic**_ as opposed to the _**epidemics**_ it may have been designed to surveil in the past? More specifically, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
+
+## Four analyses
+
+To undertake this and other research questions in the protocol, we specified a set of analyses using the OHDSI ATLAS data analysis workbench:
+
+<img width="900" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/4097cd4c-9f68-4ab2-a799-0de936a69b15">
+
+_Descriptive Analysis of Two IDSR Populations_
+
+
+<img width="750" alt="Incidence Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8bf84062-0802-43c0-a593-38c1b2748226">
+
+_Incidence Analysis of Two IDSR Populations_
+
+
+<img width="900" alt="Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/95f34107-e6fd-4888-b550-81c982ef719b">
+
+_Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed_
+
+
+<img width="900" alt="Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/d92b81a5-a721-48bf-88c3-3323e17bf034">
+
+_Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed_
+
+Human and machine readable versions of each analysis are stored in a GitHUB and referenced by a schema.org JSON-LD MedicalObservationalStudy shared with the MoHs of the several countries who are participating in the network study. Each MoH will run the same analysis with their own IDSR data.
 
 <img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
 
-Here you can see a schema.org JSON-LD description of our [MedicalObservationalStudy](https://schema.org/MedicalObservationalStudy) and its protocol. This figure comes from the MedicalObservationalStudy upper model. The protocol includes some predictive analyses and the construction of some indicators. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. The profile is not shown here. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
-
-## Two target cohorts and four outcome cohorts
-As it turns out, the IDSR framework was employed in two situations in Malawi and other countries -- the _**community**_ and _**institutions**_. In the community situation a case was started when a person was suspected to have COVID-19 based on symptoms. On the other hand, in certain institutions like jails, schools and hospitals more or less everyone was suspected regardless of symptoms because being in an institution put them "at an increased risk to exposure by Severe acute respiratory system corona virus 2" aka SARS-CoV-2 ([3655973](https://athena.ohdsi.org/search-terms/terms/3655973)). This was the condition_concept_id of their CONDITION_OCCURRENCE. It comes from the SNOMED vocabulary.
-
-Each of these situations is a different target cohort. And for each target cohort, four outcome cohorts were possible -- PCR only, Antigen Only, Antigen followed by PCR or antibody testing and no follow up testing:
-
-<img width="792" alt="image" src="https://github.com/jaygee-on-github/APHRC-LSHTM-IDSR-Project/assets/137520893/72f91477-3c10-4cd9-8782-097984cd2222">
-
-In this protocol for each of two populations -- a community cohort and an institutional cohort -- we consider the predictors of four mutually exclusive outcomes.
+Here you can see a schema.org JSON-LD description of our [MedicalObservationalStudy](https://schema.org/MedicalObservationalStudy) and the protocol. This figure comes from the MedicalObservationalStudy upper model. The protocol includes some predictive analyses and the construction of some indicators. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. The profile is not shown here. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
 
 ## Candidate covariates / predictors
 ATLAS, OHDSI's data analysis workbench, has a standard set it uses in predictive analyses. Seemingly, they are more in line with the risk factors we are accustomed to encounter in clinical research like pre-existing conditions as opposed to conditions and risk factors we might include in population health research.
