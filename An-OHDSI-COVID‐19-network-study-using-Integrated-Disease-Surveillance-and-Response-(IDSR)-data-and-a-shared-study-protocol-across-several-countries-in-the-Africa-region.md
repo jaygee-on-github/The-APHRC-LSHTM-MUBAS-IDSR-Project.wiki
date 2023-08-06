@@ -82,12 +82,13 @@ One research question we had in the protocol was how well did the IDSR do in the
 To undertake this and other research questions in the protocol, we specified a set of analyses using the OHDSI ATLAS data analysis workbench:
 
 ### Descriptive Analysis of Two IDSR Populations
-<img width="1207" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/7cca9ac5-7271-4b11-8911-adc30ed425cd">
+<img width="825" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/7cca9ac5-7271-4b11-8911-adc30ed425cd">
 
 For more on _**descriptive analysis**_ see [Cohort Characterization in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#cohort-characterization-in-atlas) in **_The Book of OHDSI_**.
 
 ### Incidence Analysis of Two IDSR Populations
-<img width="750" alt="Incidence Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8bf84062-0802-43c0-a593-38c1b2748226">
+<img width="825" alt="Incidence Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/b8dcd7ef-c9d1-406e-bada-25d52730a17e">
+
 
 For more on _**incidence analysis**_ see [Incidence Analysis in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#incidence-analysis-in-atlas) in **_The Book of OHDSI_**.
 
