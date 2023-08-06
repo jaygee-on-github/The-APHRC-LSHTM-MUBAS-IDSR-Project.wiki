@@ -82,16 +82,24 @@ One research question we had in the protocol was how well did the IDSR do in the
 To undertake this and other research questions in the protocol, we specified a set of analyses using the OHDSI ATLAS data analysis workbench:
 
 ### Descriptive Analysis of Two IDSR Populations
-<img width="900" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/4097cd4c-9f68-4ab2-a799-0de936a69b15">
+<img width="1207" alt="Descriptive Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/7cca9ac5-7271-4b11-8911-adc30ed425cd">
+
+For more on _**descriptive analysis**_ see [Cohort Characterization in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#cohort-characterization-in-atlas) in **_The Book of OHDSI_**.
 
 ### Incidence Analysis of Two IDSR Populations
 <img width="750" alt="Incidence Analysis of Two IDSR Populations" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/8bf84062-0802-43c0-a593-38c1b2748226">
 
+For more on _**incidence analysis**_ see [Incidence Analysis in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#incidence-analysis-in-atlas) in **_The Book of OHDSI_**.
+
 ### Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
 <img width="900" alt="Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/95f34107-e6fd-4888-b550-81c982ef719b">
 
+For more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
+
 ### Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
 <img width="900" alt="Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/d92b81a5-a721-48bf-88c3-3323e17bf034">
+
+Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
 ### Discussion
 Human and machine readable versions of each analysis are stored in a GitHUB and referenced by a schema.org JSON-LD MedicalObservationalStudy shared with the MoHs of the several countries who are participating in the network study. Each MoH will run the same analysis with their own IDSR data.
