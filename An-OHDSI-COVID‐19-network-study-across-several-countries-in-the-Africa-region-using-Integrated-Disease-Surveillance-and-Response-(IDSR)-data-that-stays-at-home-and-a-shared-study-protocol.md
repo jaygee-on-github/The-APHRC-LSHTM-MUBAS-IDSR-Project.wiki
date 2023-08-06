@@ -125,11 +125,10 @@ These and other UN SDG 3 indicators are _**place-based**_: they are calculated /
 
 Note that it is INSPIRE's goal to create a battery of these and/or other SDoH indicators for use in population health research.
 
-In summary:
-
+# Summary
 <img width="792" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a11e6c64-6034-49e3-ae69-75bd6cfd20d1">
 
-_Project summary_
+
 
 
 
