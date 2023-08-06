@@ -105,7 +105,8 @@ Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](http
 ### Discussion
 Human and machine readable versions of each analysis are stored in a GitHUB and referenced by a schema.org JSON-LD MedicalObservationalStudy shared with the MoHs of the several countries who are participating in the network study. Each MoH will run the same analysis with their own IDSR data.
 
-<img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/a4c79cdb-9f33-42dd-8984-6c72264ddcf5">
+<img width="550" alt="image" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/4ba77175-ed35-4bbe-a854-dcd22be9cc19">
+
 
 Here you can see a schema.org JSON-LD description of our [MedicalObservationalStudy](https://schema.org/MedicalObservationalStudy) and the protocol. This figure comes from the MedicalObservationalStudy upper model. The protocol includes some predictive analyses and the construction of some indicators. It is only partially instantiated. A profile individualizes the upper model so it can interface with a target workbench. The profile is not shown here. Currently, INSPIRE is in the process of completing a profile that goes with the OHDSI data analysis workbench. At the same time INSPIRE and the [I-DAIR](https://www.i-dair.org) data analysis workbench group are beginning a second profile in part to test if there are any gaps in the upper model and, in part, to grow the analysis capabilities of INSPIRE. See the ReadMe at [this GitHub](https://github.com/jaygee-on-github/INSPIRE-Domain-Model-for-Network-Cohort-Studies) for more details.
 
