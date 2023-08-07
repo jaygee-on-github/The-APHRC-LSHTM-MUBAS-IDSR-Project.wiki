@@ -92,12 +92,13 @@ For more on _**descriptive analysis**_ see [Cohort Characterization in ATLAS](ht
 For more on _**incidence analysis**_ see [Incidence Analysis in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#incidence-analysis-in-atlas) in **_The Book of OHDSI_**.
 
 ### Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
-<img width="900" alt="Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/af29ac4d-f307-4002-80a9-67d130de97f1">
+<img width="900" alt="Predictive Analysis of Signs and Symptoms of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/02b06541-874a-46b5-ba71-12cdb68b5062">
 
 For more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
 ### Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed
-<img width="900" alt="Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/3c851cdc-49d9-47e9-b715-c319676052df">
+<img width="900" alt="Predictive Analysis of Risk Factors of Persons Under Investigation (PUIs) Who Are COVID-19 Confirmed" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/80ca4cb1-4938-457b-b677-4223c239345b">
+
 
 Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
