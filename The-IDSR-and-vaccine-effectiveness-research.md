@@ -29,6 +29,7 @@ INSPIRE is conducting a network study on COVID-19 vaccine effectiveness across s
 ## The PROVE analysis plan
 The [statistical analysis plan](https://www.dropbox.com/scl/fi/rd80u86tpr2k6d79x0v2c/Statistical-analysis-Plan-English.pdf?rlkey=gbdn67byblhlnd9dambpmx7kw&dl=0) covers the objectives of assessing the Covid-19 vaccine effectiveness, Vaccine uptake determinants, and impact of pandemic on Health programs in Africa, carried out in African Union member states. This statistical analysis plan is written in support of, and is entirely consistent with the full trial protocol.
 
+### Limitations
 We note that the PROVE analysis plan does not include a section on _**method validation**_. A method validation plan for PROVE would test whether the approach PROVE takes to mitigate confounders is working. A best practice here is to specify [falsification endpoints](https://theincidentaleconomist.com/wordpress/methods-falsification-tests/). A falsification endpoint is an implausible outcome for a given intervention. Were we to take the same approach to mitigating confounders in a new analysis that uses the falsification endpoint as the outcome we hypothesize, if an intervention has a positive effect, then we can conclude that there are still causes in play alongside the intervention that our design has not accounted for. A best practice is to execute our strategy for mitigating confounders with many falsification endpoints. A data analysis workbench like ATLAS provides decision support for choosing these "negative controls". 
 
 ## The study design in ATLAS
