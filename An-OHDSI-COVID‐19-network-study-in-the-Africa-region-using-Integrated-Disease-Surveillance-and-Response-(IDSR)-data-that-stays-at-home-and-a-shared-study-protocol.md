@@ -77,7 +77,7 @@ Once the IDSR has been standardised, it can be used in support of one or more ne
 
 One research question we had in the protocol was how well did the IDSR do in the pandemic or, again, how useful was its three tiered classification system during a _**pandemic**_ as opposed to the _**epidemics**_ it may have been designed to surveil in the past? More specifically, what practices did countries follow when they confirmed COVID-19 cases during the pandemic with specimen collection and labs? And what were the predictors of those practices?
 
-## Four analyses
+## Many analyses
 
 To undertake this and other research questions in the protocol, we specified a set of analyses using the OHDSI ATLAS data analysis workbench:
 
@@ -98,6 +98,11 @@ For more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohd
 
 ### Predictive analysis of suspected from symptoms that received PCR only testing
 <img width="1319" alt="Predictive analysis of suspected that received pcr only" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/e0882145-eb7f-4e32-8bc0-43610fd1cfbc">
+
+Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
+
+### Predictive analysis of suspected from symptoms that received antigen followed by PCR or antibody testing
+<img width="1319" alt="Predictive analysis of suspected that received antigen followed by pcr or antibody" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/65720af3-faf7-489f-980b-5a8dbe86c0dc">
 
 Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
