@@ -92,17 +92,22 @@ For more on _**descriptive analysis**_ see [Cohort Characterization in ATLAS](ht
 For more on _**incidence analysis**_ see [Incidence Analysis in ATLAS](https://ohdsi.github.io/TheBookOfOhdsi/Characterization.html#incidence-analysis-in-atlas) in **_The Book of OHDSI_**.
 
 ### Predictive analysis of suspected from symptoms that received antigen only testing
-<img width="1286" alt="Predictive analysis of suspected that received antigen only" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/e8ca6b8f-9a22-43b3-9dc0-fab6c8f4d091">
+<img width="900" alt="Predictive analysis of suspected that received antigen only" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/e8ca6b8f-9a22-43b3-9dc0-fab6c8f4d091">
 
 For more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
 ### Predictive analysis of suspected from symptoms that received PCR only testing
-<img width="1319" alt="Predictive analysis of suspected that received pcr only" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/e0882145-eb7f-4e32-8bc0-43610fd1cfbc">
+<img width="900" alt="Predictive analysis of suspected that received pcr only" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/e0882145-eb7f-4e32-8bc0-43610fd1cfbc">
 
 Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
 ### Predictive analysis of suspected from symptoms that received antigen followed by PCR or antibody testing
-<img width="1319" alt="Predictive analysis of suspected that received antigen followed by pcr or antibody" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/65720af3-faf7-489f-980b-5a8dbe86c0dc">
+<img width="900" alt="Predictive analysis of suspected that received antigen followed by pcr or antibody" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/65720af3-faf7-489f-980b-5a8dbe86c0dc">
+
+Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
+
+### Predictive analysis of suspected from symptoms subsequently subject to one or more protocol errors
+<img width="900" alt="Predictive analysis of suspected subsequently subject to one or more protocol errors" src="https://github.com/jaygee-on-github/The-APHRC-LSHTM-MUBAS-IDSR-Project/assets/137520893/56286805-24d1-4dbf-a3bc-a1c5bf185344">
 
 Again, for more on _**predictive analysis**_ see [Patient-Level Prediction](https://ohdsi.github.io/TheBookOfOhdsi/PatientLevelPrediction.html) in **_The Book of OHDSI_**.
 
